@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fab-voice-studio"
+version = "1.0.0"
+description = "Bangla and English narration studio for Windows"
+requires-python = ">=3.12"
+dependencies = [
+  "PySide6==6.12.1",     # LGPL-3.0: interface and playback
+  "edge-tts==7.4.2",     # LGPL-3.0 / MIT: online voices
+  "httpx==0.29.0",       # BSD-3: ElevenLabs, Azure, model downloads
+  "keyring==25.7.0",     # MIT: Windows Credential Manager
+  "numpy==2.5.5",        # BSD-3: audio samples
+  "regex==2026.12.23",   # Apache-2.0: letters as a reader counts them
+]
+
+[project.optional-dependencies]
+dev = ["pytest==9.2.0", "pytest-qt==4.5.0", "ruff==0.17.8", "mypy==2.5.0", "pyinstaller==6.22.3"]
+
+[project.gui-scripts]
+fab-voice-studio = "fab_voice_studio.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = ["live: calls a real online service or a real offline model; run by hand with -m live"]
+addopts = "-m 'not live' -q"
+
+[tool.ruff]
+line-length = 130
+src = ["src", "tests"]
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501", "RUF001", "RUF002", "RUF003", "E701", "E702", "SIM105", "B008"]
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "src"
+packages = ["fab_voice_studio.domain", "fab_voice_studio.text", "fab_voice_studio.services"]
+disallow_untyped_defs = true
+follow_imports = "silent"
+ignore_missing_imports = true

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-piper/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Release build: made by packaging/build.py
+build/
+dist/
+packaging/downloads/
+
+# Made by the app: audio exports and downloaded voices
+samples/
+*.onnx
+*.onnx.json
+
+# Keys and local settings
+.env
+.env.*
+*.pem
+*.pfx
+
+# Editors and Windows
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

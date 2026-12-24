@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.png binary
+*.ico binary
+*.ttf binary
+*.mp3 binary
+# Speech stored as text; not worth a diff
+prototype/clips-*.js -diff linguist-generated
+prototype/** linguist-documentation
