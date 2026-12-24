@@ -1,0 +1,446 @@
+# MASTER DEVELOPMENT PROMPT
+## Project: Fab Voice Studio – AI-Powered Text-to-Speech Desktop Application
+
+Act as a Senior Python Desktop Application Engineer, AI Audio Engineer, UI/UX Designer, and Software Architect.
+
+Your task is to develop **Fab Voice Studio**, a professional Windows desktop Text-to-Speech application inspired by the workflow and usability of ElevenLabs.
+
+Use the two attached screenshots as visual references:
+1. Voice Library / Voice Discovery interface.
+2. Text-to-Speech workspace with script editor and voice settings.
+
+Do not copy ElevenLabs branding, logo, proprietary assets, or exact interface. Create an original Fab Voice Studio identity.
+
+---
+
+## 1. Project Requirements
+
+- Application name: Fab Voice Studio
+- Platform: Windows 10/11 Desktop
+- Programming language: Python
+- Primary UI: Modern, professional desktop interface
+- Languages: Bengali and English
+- Voice style: Professional, Documentary, Narration
+- Operation: Hybrid (Online + Offline)
+- Audio export: MP3 and WAV
+- Architecture: Modular, maintainable, extensible
+
+First inspect the existing project files and understand the current implementation before changing anything.
+
+Existing Phase 1 uses Python, CustomTkinter and Edge TTS. Preserve working functionality unless there is a clear technical reason to replace it.
+
+Do not delete existing working features.
+
+## 2. UI/UX Design
+
+Build a premium desktop interface inspired by the attached screenshots.
+
+### Main application layout
+
+**Left Sidebar**
+- Home
+- Text to Speech
+- Voice Library
+- Audio Library
+- History
+- Settings
+- About
+
+**Top Navigation**
+- Fab Voice Studio logo
+- Text to Speech page title
+- Online / Offline / Hybrid status
+- Help
+- Account / Settings
+
+**Main Workspace: Three-column layout**
+
+Column A – Script Editor:
+- Bengali tab
+- English tab
+- Large text editor
+- Character counter
+- Paste text
+- Clear text
+- Auto-tag
+- Preview
+- Generate Speech
+
+Column B – Speech Settings:
+- Selected voice card
+- Voice name and description
+- Model selection
+- Stability
+- Similarity
+- Style
+- Speed
+- Pitch, where supported
+- Output format
+- Audio quality
+- Advanced settings
+
+Column C – Voice Library:
+- Explore tab
+- My Voices tab
+- Search voice
+- Language filter
+- Category filter
+- Gender filter
+- Age filter, if metadata exists
+- Narration
+- Conversational
+- Social Media
+- Educational
+- Advertisement
+- Entertainment
+- Voice preview button
+- Select voice button
+
+**Bottom Audio Player**
+- Play / Pause
+- Progress bar
+- Current time / Duration
+- Volume
+- Download MP3
+- Download WAV
+- Open output folder
+
+Use scrollable panels where necessary. Avoid overcrowding the interface.
+
+## 3. Voice Library
+
+Create a searchable and filterable voice catalog.
+
+Initial voice categories:
+- Bengali Male
+- Bengali Female
+- English Male
+- English Female
+- Documentary
+- Storytelling
+- News Narration
+- Educational
+- Corporate
+- Advertisement
+
+Each voice should contain:
+- Voice ID
+- Display name
+- Language
+- Gender, if known
+- Accent, if known
+- Category
+- Provider
+- Description
+- Preview capability
+- Availability status
+
+Important:
+Do not invent voices or claim that a voice exists in a provider's library without verifying it.
+
+Create a provider-based architecture so different voice engines can supply their own voice catalogs.
+
+## 4. TTS Engine Architecture
+
+Build a provider-independent TTS engine.
+
+Create an abstract provider interface with methods such as:
+
+- get_voices()
+- generate_speech()
+- preview_voice()
+- get_supported_languages()
+- get_provider_status()
+
+Initial providers:
+
+### Provider A: Edge TTS
+- Online voice generation
+- Bengali support where available
+- English support
+- Voice selection
+- Speed adjustment
+- Pitch adjustment
+- MP3 output
+
+### Provider B: ElevenLabs API
+- Optional API integration
+- API key configured by the user
+- Voice catalog where API access permits
+- Model selection according to provider availability
+- Voice settings according to API support
+- MP3/WAV output where supported
+
+Never hardcode API keys.
+
+### Provider C: Offline TTS
+- Design an offline provider interface.
+- Evaluate Piper or another suitable local TTS engine.
+- Check actual Bengali and English voice availability before exposing a voice as selectable.
+- Download and manage local voice models.
+- Generate speech without internet once the required models are installed.
+
+Do not pretend that Edge TTS, ElevenLabs, and offline engines support identical settings.
+
+## 5. Hybrid Mode
+
+Implement automatic provider selection.
+
+Expected behavior:
+
+1. If Online mode is selected, use the selected online provider.
+2. If Offline mode is selected, use the installed offline engine.
+3. If Hybrid mode is selected, use the preferred online provider.
+4. If the online provider fails, offer an offline fallback when a compatible offline voice is installed.
+5. Clearly show which provider generated the audio.
+
+Never silently switch voice engines if the fallback voice has a significantly different voice identity.
+
+## 6. Documentary Voice Presets
+
+Create these presets:
+
+- Professional Documentary
+- News Presenter
+- Calm Storyteller
+- Corporate Narrator
+- Educational Instructor
+- Social Media Presenter
+- Advertisement Voice
+
+Each preset should configure only settings supported by the selected provider.
+
+Allow users to customize and save their own presets.
+
+## 7. Audio Generation Workflow
+
+Expected workflow:
+
+1. User opens Fab Voice Studio.
+2. Selects Bengali or English.
+3. Writes or pastes a script.
+4. Opens Voice Library.
+5. Searches and previews available voices.
+6. Selects a voice.
+7. Selects a model where supported.
+8. Adjusts speech settings.
+9. Clicks Generate Speech.
+10. Application displays generation progress.
+11. Generated audio appears in the Audio Player.
+12. User plays, pauses, downloads or saves the audio.
+
+Include:
+- Empty-input validation
+- Provider connection validation
+- Generation error handling
+- Progress feedback
+- Output file validation
+- Safe filenames
+- Cancellation support where possible
+
+Do not freeze the UI during generation. Use background tasks or worker threads.
+
+## 8. Audio Library and History
+
+Implement a local audio library.
+
+Store:
+- Audio filename
+- Original text
+- Language
+- Voice name
+- Provider
+- Model
+- Preset
+- Creation date
+- Duration
+- Audio file path
+
+Features:
+- Search history
+- Play previous audio
+- Delete audio
+- Rename audio
+- Export audio
+- Reuse previous script
+- Filter by language and date
+
+Use SQLite for local metadata storage.
+
+## 9. Settings
+
+Create a professional settings page.
+
+Include:
+- Default language
+- Default voice
+- Default provider
+- Hybrid mode preference
+- Output directory
+- Default audio format
+- Audio quality
+- API key management
+- Offline model management
+- Theme (Light / Dark)
+- Application startup preferences
+
+Protect API credentials using an appropriate secure Windows credential-storage mechanism. Do not store secrets in source code or plain-text configuration files.
+
+## 10. Suggested Project Structure
+
+Use a modular structure similar to:
+
+Fab_Voice_Studio/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── run_setup.bat
+│
+├── ui/
+│   ├── main_window.py
+│   ├── sidebar.py
+│   ├── script_editor.py
+│   ├── voice_library.py
+│   ├── speech_settings.py
+│   ├── audio_player.py
+│   ├── audio_library.py
+│   └── settings_page.py
+│
+├── engines/
+│   ├── base_provider.py
+│   ├── edge_provider.py
+│   ├── elevenlabs_provider.py
+│   ├── offline_provider.py
+│   └── hybrid_manager.py
+│
+├── services/
+│   ├── audio_service.py
+│   ├── voice_service.py
+│   └── history_service.py
+│
+├── database/
+│   ├── db.py
+│   └── schema.sql
+│
+├── assets/
+│   ├── icons/
+│   └── images/
+│
+├── output/
+│
+└── tests/
+
+You may improve this structure if technically justified.
+
+## 11. Technical Quality
+
+- Use clean, modular Python code.
+- Separate UI, business logic and TTS providers.
+- Use type hints.
+- Add exception handling.
+- Use logging.
+- Avoid blocking the UI thread.
+- Validate generated audio files.
+- Use configurable application paths.
+- Avoid unnecessary dependencies.
+- Support Windows paths correctly.
+- Keep the application maintainable.
+
+## 12. Development Phases
+
+Do not attempt to build everything in one step.
+
+Phase 1 – UI Foundation:
+- Main window
+- Sidebar
+- Script editor
+- Speech settings
+- Voice Library UI
+- Audio player layout
+
+Phase 2 – Online TTS:
+- Edge TTS integration
+- Voice selection
+- Bengali and English generation
+- MP3 export
+
+Phase 3 – Advanced Voice:
+- ElevenLabs API integration
+- Voice catalog
+- Model selection
+- Supported voice settings
+
+Phase 4 – Offline TTS:
+- Offline engine integration
+- Model installation
+- Offline generation
+- Hybrid fallback
+
+Phase 5 – Audio Library:
+- SQLite
+- History
+- Search
+- Reuse and export
+
+Phase 6 – Packaging:
+- Windows EXE
+- Installer
+- Application icon
+- Dependency management
+- Final testing
+
+## 13. Important Development Rules
+
+1. First inspect all existing project files.
+2. Give me a short technical assessment before modifying code.
+3. Implement one phase at a time.
+4. Do not create fake functionality.
+5. Do not show buttons that appear functional but do nothing.
+6. Clearly identify features that are implemented versus planned.
+7. Do not invent API credentials, voice IDs or model names.
+8. Never expose API keys in logs.
+9. Test each feature before moving to the next phase.
+10. Preserve existing working functionality.
+11. Provide complete updated source files, not incomplete snippets.
+12. Maintain a README with installation and execution instructions.
+13. Explain how to run the application in Windows PowerShell.
+
+## 14. Phase 1 Acceptance Criteria
+
+Phase 1 is complete only when:
+
+- Application opens successfully.
+- Modern desktop UI is displayed.
+- Sidebar navigation works.
+- Bengali and English tabs work.
+- Script editor accepts Unicode Bengali text.
+- Character counter updates.
+- Voice Library opens and closes.
+- Search and filters work with available catalog data.
+- Speech settings controls respond.
+- UI remains responsive.
+- No major layout overflow occurs at normal desktop resolutions.
+
+Do not claim a feature is complete until it has been tested.
+
+---
+
+## YOUR FIRST TASK
+
+Start with Phase 1 only.
+
+Inspect my existing Fab Voice Studio project, understand the current files, and then implement the professional UI based on the attached reference screenshots.
+
+Do not start Phase 2, Phase 3 or Phase 4 until I approve Phase 1.
+
+At the end, provide:
+1. List of modified files.
+2. List of new files.
+3. Installation commands.
+4. Run commands.
+5. Implemented feature checklist.
+6. Known limitations.
+7. Screenshots of the working application.
+
+My goal is to build a professional, reliable Bengali and English AI voice generation desktop application—not just a UI demo.

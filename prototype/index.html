@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Fab Voice Studio prototype</title>
+<meta name="claude:search" content="Interactive prototype of a Bangla and English text-to-speech desktop studio. Edit a script by paragraph, pick and compare voices, generate takes, follow words as they are spoken, and export audio or subtitles. White workspace with a cobalt side rail and waveforms that hang from a line like Bangla letters. Also: TTS app mock-up, voiceover editor.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Bangla:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="app">
+  <nav class="rail" aria-label="Main">
+    <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 9h32M9 9v13M15 9v22M21 9v15M27 9v25M33 9v9"/></svg><b>Fab Voice Studio</b></div>
+    <div id="nav"></div>
+    <p class="ver">Prototype 2.0<br>DBL Digital</p>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+  <section class="dock" aria-label="Player">
+    <div class="keys">
+      <button class="ib" id="prev" aria-label="Previous paragraph"></button>
+      <button class="play" id="play" aria-label="Play"></button>
+      <button class="ib" id="next" aria-label="Next paragraph"></button>
+    </div>
+    <div class="wave">
+      <div class="now"><b id="nowname"></b><span id="nowvoice"></span><time id="clock">0:00 / 0:00</time></div>
+      <canvas id="wave" tabindex="0" role="slider" aria-label="Position in audio" aria-valuemin="0"></canvas>
+    </div>
+    <label class="vol"><span class="sr">Volume</span><i></i><input id="vol" type="range" min="0" max="1" step=".05" value=".9"></label>
+    <button class="btn" id="export">Export</button>
+  </section>
+</div>
+<dialog id="dlg" aria-label="Dialog"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="normalize.js"></script>
+<script src="samples.js"></script>
+<script src="voices.js"></script>
+<script src="clips-bn.js"></script>
+<script src="clips-en.js"></script>
+<script src="audio.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
