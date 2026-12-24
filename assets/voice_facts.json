@@ -1,0 +1,454 @@
+{
+"checked": "2026-12-24",
+"note": "Median pitch in Hz and nine-bar loudness shape of the preview line, measured with audio/voiceprint.py.",
+"voices": {
+"edge:bn-BD-NabanitaNeural": {
+"hz": 216,
+"print": [
+84,
+99,
+76,
+46,
+0,
+76,
+89,
+63,
+46
+]
+},
+"edge:bn-BD-PradeepNeural": {
+"hz": 127,
+"print": [
+66,
+96,
+78,
+61,
+1,
+0,
+95,
+99,
+61
+]
+},
+"edge:bn-IN-BashkarNeural": {
+"hz": 126,
+"print": [
+59,
+81,
+56,
+57,
+1,
+99,
+86,
+45,
+45
+]
+},
+"edge:bn-IN-TanishaaNeural": {
+"hz": 242,
+"print": [
+82,
+94,
+71,
+52,
+0,
+99,
+92,
+71,
+68
+]
+},
+"edge:en-AU-WilliamMultilingualNeural": {
+"hz": 114,
+"print": [
+86,
+99,
+61,
+69,
+24,
+95,
+92,
+66,
+61
+]
+},
+"edge:en-GB-OliverNeural": {
+"hz": 120,
+"print": [
+83,
+99,
+73,
+39,
+0,
+0,
+82,
+65,
+38
+]
+},
+"edge:en-US-AndrewMultilingualNeural": {
+"hz": 138,
+"print": [
+91,
+81,
+55,
+73,
+30,
+99,
+64,
+58,
+41
+]
+},
+"edge:en-US-AndrewNeural": {
+"hz": 130,
+"print": [
+99,
+84,
+67,
+51,
+72,
+0,
+88,
+65,
+54
+]
+},
+"edge:en-US-AriaNeural": {
+"hz": 222,
+"print": [
+96,
+61,
+69,
+58,
+0,
+0,
+99,
+83,
+37
+]
+},
+"edge:en-US-AvaMultilingualNeural": {
+"hz": 222,
+"print": [
+99,
+81,
+46,
+47,
+9,
+96,
+87,
+35,
+58
+]
+},
+"edge:en-US-BrianMultilingualNeural": {
+"hz": 139,
+"print": [
+99,
+93,
+59,
+62,
+21,
+92,
+90,
+70,
+51
+]
+},
+"edge:en-US-ChristopherNeural": {
+"hz": 119,
+"print": [
+94,
+87,
+83,
+72,
+1,
+0,
+99,
+84,
+43
+]
+},
+"edge:en-US-EmmaMultilingualNeural": {
+"hz": 198,
+"print": [
+99,
+90,
+75,
+52,
+27,
+88,
+95,
+60,
+46
+]
+},
+"edge:en-US-GuyNeural": {
+"hz": 170,
+"print": [
+85,
+80,
+84,
+79,
+0,
+0,
+99,
+94,
+77
+]
+},
+"edge:en-US-JennyNeural": {
+"hz": 183,
+"print": [
+99,
+77,
+58,
+32,
+0,
+0,
+98,
+53,
+21
+]
+},
+"piper:bn_BD-google-medium#0": {
+"hz": 145,
+"print": [
+90,
+99,
+75,
+63,
+0,
+99,
+94,
+72,
+33
+]
+},
+"piper:bn_BD-google-medium#1": {
+"hz": 140,
+"print": [
+72,
+99,
+85,
+80,
+2,
+99,
+96,
+78,
+55
+]
+},
+"piper:bn_BD-google-medium#10": {
+"hz": 166,
+"print": [
+92,
+99,
+93,
+88,
+0,
+89,
+99,
+96,
+83
+]
+},
+"piper:bn_BD-google-medium#11": {
+"hz": 163,
+"print": [
+84,
+98,
+83,
+81,
+0,
+99,
+98,
+96,
+72
+]
+},
+"piper:bn_BD-google-medium#12": {
+"hz": 256,
+"print": [
+99,
+89,
+82,
+75,
+20,
+97,
+99,
+82,
+69
+]
+},
+"piper:bn_BD-google-medium#13": {
+"hz": 151,
+"print": [
+93,
+98,
+89,
+90,
+32,
+91,
+99,
+90,
+91
+]
+},
+"piper:bn_BD-google-medium#14": {
+"hz": 144,
+"print": [
+86,
+99,
+85,
+73,
+0,
+92,
+99,
+86,
+83
+]
+},
+"piper:bn_BD-google-medium#15": {
+"hz": 229,
+"print": [
+99,
+84,
+80,
+81,
+27,
+90,
+99,
+85,
+68
+]
+},
+"piper:bn_BD-google-medium#2": {
+"hz": 155,
+"print": [
+99,
+95,
+70,
+54,
+0,
+99,
+70,
+73,
+64
+]
+},
+"piper:bn_BD-google-medium#3": {
+"hz": 165,
+"print": [
+74,
+98,
+79,
+71,
+28,
+96,
+99,
+55,
+80
+]
+},
+"piper:bn_BD-google-medium#4": {
+"hz": 139,
+"print": [
+85,
+99,
+77,
+64,
+0,
+92,
+99,
+63,
+47
+]
+},
+"piper:bn_BD-google-medium#5": {
+"hz": 151,
+"print": [
+85,
+98,
+79,
+82,
+1,
+91,
+99,
+65,
+63
+]
+},
+"piper:bn_BD-google-medium#6": {
+"hz": 147,
+"print": [
+99,
+79,
+60,
+69,
+3,
+96,
+99,
+90,
+77
+]
+},
+"piper:bn_BD-google-medium#7": {
+"hz": 152,
+"print": [
+93,
+99,
+79,
+65,
+0,
+87,
+99,
+84,
+89
+]
+},
+"piper:bn_BD-google-medium#8": {
+"hz": 148,
+"print": [
+94,
+99,
+86,
+89,
+1,
+98,
+99,
+71,
+62
+]
+},
+"piper:bn_BD-google-medium#9": {
+"hz": 127,
+"print": [
+98,
+94,
+68,
+79,
+11,
+99,
+96,
+86,
+71
+]
+},
+"piper:en_GB-cori-high#0": {
+"hz": 216,
+"print": [
+98,
+93,
+83,
+76,
+53,
+1,
+99,
+92,
+62
+]
+}
+}
+}

@@ -1,0 +1,12 @@
+{
+  "checked": "2026-12-24",
+  "source": "https://elevenlabs.io/docs/overview/models",
+  "note": "Used until the account's own model list has been loaded, and for facts that list does not carry.",
+  "models": {
+    "eleven_v4": {"name": "Eleven v4", "languages": ["bn", "en"], "max_chars": 100000, "tags": true, "controls": ["stability", "similarity_boost"], "note": "Speed and Style are not offered for this model. Use delivery tags such as [whispers] or [sighs] in the script."},
+    "eleven_v4_turbo": {"name": "Eleven v4 Turbo", "languages": ["bn", "en"], "max_chars": null, "tags": true, "controls": ["stability", "similarity_boost"], "note": "Speed and Style are not offered for this model. Use delivery tags such as [whispers] or [sighs] in the script."},
+    "eleven_v3": {"name": "Eleven v3", "languages": ["bn", "en"], "max_chars": 5000, "tags": true, "controls": ["stability"], "note": "Only Stability is offered for this model. Use delivery tags in the script."},
+    "eleven_multilingual_v2": {"name": "Eleven Multilingual v2", "languages": ["en"], "max_chars": 10000, "tags": false, "controls": ["stability", "similarity_boost", "style", "speed", "use_speaker_boost"], "note": "This model has no Bangla."},
+    "eleven_flash_v2_5": {"name": "Eleven Flash v2.5", "languages": ["en"], "max_chars": 40000, "tags": false, "controls": ["stability", "similarity_boost", "speed"], "note": "This model has no Bangla."}
+  }
+}

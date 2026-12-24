@@ -1,0 +1,807 @@
+{
+"form": 2,
+"checked": "2026-12-24T09:30:32.546+00:00",
+"voices": [
+{
+"engine": "edge",
+"id": "bn-BD-NabanitaNeural",
+"name": "Nabanita",
+"language": "bn",
+"region": "Bangladesh",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "bn-BD-PradeepNeural",
+"name": "Pradeep",
+"language": "bn",
+"region": "Bangladesh",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "bn-IN-BashkarNeural",
+"name": "Bashkar",
+"language": "bn",
+"region": "India",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "bn-IN-TanishaaNeural",
+"name": "Tanishaa",
+"language": "bn",
+"region": "India",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-AU-WilliamMultilingualNeural",
+"name": "William (multilingual)",
+"language": "en",
+"region": "Australia",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-AU-NatashaNeural",
+"name": "Natasha",
+"language": "en",
+"region": "Australia",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-CA-ClaraNeural",
+"name": "Clara",
+"language": "en",
+"region": "Canada",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-CA-LiamNeural",
+"name": "Liam",
+"language": "en",
+"region": "Canada",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-HK-YanNeural",
+"name": "Yan",
+"language": "en",
+"region": "Hong Kong SAR",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-HK-SamNeural",
+"name": "Sam",
+"language": "en",
+"region": "Hong Kong SAR",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-IN-NeerjaExpressiveNeural",
+"name": "NeerjaExpressive",
+"language": "en",
+"region": "India",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-IN-NeerjaNeural",
+"name": "Neerja",
+"language": "en",
+"region": "India",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-IN-PrabhatNeural",
+"name": "Prabhat",
+"language": "en",
+"region": "India",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-IE-ConnorNeural",
+"name": "Connor",
+"language": "en",
+"region": "Ireland",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-IE-EmilyNeural",
+"name": "Emily",
+"language": "en",
+"region": "Ireland",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-AvaNeural",
+"name": "Ava",
+"language": "en",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Expressive",
+"Caring",
+"Pleasant",
+"Friendly",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-AndrewNeural",
+"name": "Andrew",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Warm",
+"Confident",
+"Authentic",
+"Honest",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-EmmaNeural",
+"name": "Emma",
+"language": "en",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Cheerful",
+"Clear",
+"Conversational",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-BrianNeural",
+"name": "Brian",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Approachable",
+"Casual",
+"Sincere",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-KE-AsiliaNeural",
+"name": "Asilia",
+"language": "en",
+"region": "Kenya",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-KE-ChilembaNeural",
+"name": "Chilemba",
+"language": "en",
+"region": "Kenya",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-NZ-MitchellNeural",
+"name": "Mitchell",
+"language": "en",
+"region": "New Zealand",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-NZ-MollyNeural",
+"name": "Molly",
+"language": "en",
+"region": "New Zealand",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-NG-AbeoNeural",
+"name": "Abeo",
+"language": "en",
+"region": "Nigeria",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-NG-EzinneNeural",
+"name": "Ezinne",
+"language": "en",
+"region": "Nigeria",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-PH-JamesNeural",
+"name": "James",
+"language": "en",
+"region": "Philippines",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-PH-RosaNeural",
+"name": "Rosa",
+"language": "en",
+"region": "Philippines",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-SG-LunaNeural",
+"name": "Luna",
+"language": "en",
+"region": "Singapore",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-SG-WayneNeural",
+"name": "Wayne",
+"language": "en",
+"region": "Singapore",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-ZA-LeahNeural",
+"name": "Leah",
+"language": "en",
+"region": "South Africa",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-ZA-LukeNeural",
+"name": "Luke",
+"language": "en",
+"region": "South Africa",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-TZ-ElimuNeural",
+"name": "Elimu",
+"language": "en",
+"region": "Tanzania",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-TZ-ImaniNeural",
+"name": "Imani",
+"language": "en",
+"region": "Tanzania",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-GB-HollieNeural",
+"name": "Hollie",
+"language": "en",
+"region": "United Kingdom",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-GB-OliverNeural",
+"name": "Oliver",
+"language": "en",
+"region": "United Kingdom",
+"gender": "Male",
+"tags": [
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-AnaNeural",
+"name": "Ana",
+"language": "en",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Cute",
+"Cartoon",
+"Conversation"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-AndrewMultilingualNeural",
+"name": "Andrew (multilingual)",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Warm",
+"Confident",
+"Authentic",
+"Honest",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-AriaNeural",
+"name": "Aria",
+"language": "en",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Positive",
+"Confident",
+"News",
+"Novel"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-AvaMultilingualNeural",
+"name": "Ava (multilingual)",
+"language": "en",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Expressive",
+"Caring",
+"Pleasant",
+"Friendly",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-BrianMultilingualNeural",
+"name": "Brian (multilingual)",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Approachable",
+"Casual",
+"Sincere",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-ChristopherNeural",
+"name": "Christopher",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Reliable",
+"Authority",
+"News",
+"Novel"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-EmmaMultilingualNeural",
+"name": "Emma (multilingual)",
+"language": "en",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Cheerful",
+"Clear",
+"Conversational",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-EricNeural",
+"name": "Eric",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Rational",
+"News",
+"Novel"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-GuyNeural",
+"name": "Guy",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Passion",
+"News",
+"Novel"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-JennyNeural",
+"name": "Jenny",
+"language": "en",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Considerate",
+"Comfort"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-MichelleNeural",
+"name": "Michelle",
+"language": "en",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Friendly",
+"Pleasant",
+"News",
+"Novel"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-RogerNeural",
+"name": "Roger",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Lively",
+"News",
+"Novel"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-SteffanNeural",
+"name": "Steffan",
+"language": "en",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Rational",
+"News",
+"Novel"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-AU-WilliamMultilingualNeural",
+"name": "William (multilingual)",
+"language": "bn",
+"region": "Australia",
+"gender": "Male",
+"tags": [
+"Speaks Bangla",
+"Friendly",
+"Positive"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-AndrewMultilingualNeural",
+"name": "Andrew (multilingual)",
+"language": "bn",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Speaks Bangla",
+"Warm",
+"Confident",
+"Authentic",
+"Honest",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-AvaMultilingualNeural",
+"name": "Ava (multilingual)",
+"language": "bn",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Speaks Bangla",
+"Expressive",
+"Caring",
+"Pleasant",
+"Friendly",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-BrianMultilingualNeural",
+"name": "Brian (multilingual)",
+"language": "bn",
+"region": "United States",
+"gender": "Male",
+"tags": [
+"Speaks Bangla",
+"Approachable",
+"Casual",
+"Sincere",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+},
+{
+"engine": "edge",
+"id": "en-US-EmmaMultilingualNeural",
+"name": "Emma (multilingual)",
+"language": "bn",
+"region": "United States",
+"gender": "Female",
+"tags": [
+"Speaks Bangla",
+"Cheerful",
+"Clear",
+"Conversational",
+"Conversation",
+"Copilot"
+],
+"licence": "Unofficial online service. Use Azure Speech for a commercial release.",
+"commercial_use": "check"
+}
+]
+}
